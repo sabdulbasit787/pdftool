@@ -3,17 +3,15 @@
 45 private PDF, Word, Excel and image tools in one desktop app. Your files
 never leave your computer.
 
-## Download
+## Download (version 1.0.0)
 
-Go to **[Releases](../../releases/latest)** and download:
-
-- **Pdftool.exe** – runs straight away, no install needed
-- **Pdftool_x.x.x_x64_en-US.msi** – installer with Start-menu shortcut
+- **[Download Pdftool.exe](https://github.com/sabdulbasit787/pdftool/raw/main/download/Pdftool.exe)** (9 MB): runs straight away, no install needed
+- **[Download Pdftool-Setup.msi](https://github.com/sabdulbasit787/pdftool/raw/main/download/Pdftool-Setup.msi)** (4 MB): installer with Start-menu shortcut and uninstaller
 
 Windows may show "Windows protected your PC" because the app isn't
 code-signed yet. Click **More info > Run anyway**.
 
-Requires Windows 10 or 11.
+Needs Windows 10 or 11 and an internet connection.
 
 ---
 Made by Abdul Basit Soomro
